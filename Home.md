@@ -9,3 +9,4 @@ Welcome to the osg- wiki!
 # 地图数据获取[地图数据](http://blog.csdn.net/giantchen547792075/article/details/9017529)
 # vtp工程[vtp网站](http://vterrain.org/)
 # 飞行模拟器[飞行模拟器](http://home.flightgear.org/download/)
+# [国内的一家osgearth公司](http://www.sxsim.com/h-col-107.html)
